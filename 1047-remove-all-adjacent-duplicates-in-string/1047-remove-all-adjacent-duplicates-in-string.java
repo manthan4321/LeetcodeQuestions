@@ -1,12 +1,13 @@
 class Solution {
     public String removeDuplicates(String s) {
+        int n=s.length();
         Stack<Character>st=new Stack<>();
         StringBuilder sb=new StringBuilder();
-        int n=s.length();
         int i=0;
         while(i<n){
-            if(st.empty() || st.peek()!=s.charAt(i)){
-                st.push(s.charAt(i));
+            char ch=s.charAt(i);
+            if(st.empty() || st.peek()!=ch){
+                st.push(ch);
                 i++;
             }
             else{
@@ -14,7 +15,6 @@ class Solution {
                 i++;
             }
         }
-
         while(st.size()>0){
             sb.append(st.pop());
         }
@@ -22,5 +22,6 @@ class Solution {
         return sb.toString();
 
 
+        
     }
 }
