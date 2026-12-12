@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0704-binary-search) |
+| [0739-daily-temperatures](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0739-daily-temperatures) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0877-stone-game) |
 | [0905-sort-array-by-parity](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0905-sort-array-by-parity) |
@@ -368,6 +369,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0503-next-greater-element-ii) |
 | [0682-baseball-game](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0682-baseball-game) |
+| [0739-daily-temperatures](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0739-daily-temperatures) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/manthan4321/LeetcodeQuestions/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/manthan4321/LeetcodeQuestions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/manthan4321/LeetcodeQuestions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -379,6 +381,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0042-trapping-rain-water) |
 | [0503-next-greater-element-ii](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0503-next-greater-element-ii) |
+| [0739-daily-temperatures](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/manthan4321/LeetcodeQuestions/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2487-remove-nodes-from-linked-list](https://github.com/manthan4321/LeetcodeQuestions/tree/master/2487-remove-nodes-from-linked-list) |
 ## Linked List
