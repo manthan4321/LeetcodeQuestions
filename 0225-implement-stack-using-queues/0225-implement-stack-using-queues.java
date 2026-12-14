@@ -6,29 +6,22 @@ class MyStack {
     }
     
     public void push(int x) {
-        q.add(x);
+       q.add(x);
+       int n=q.size();
+       for(int i=0;i<n-1;i++){
+        q.add(q.remove());
+       }
         
     }
     
     public int pop() {
-        int n=q.size();
-        for(int i=0;i<n-1;i++){
-            q.add(q.remove());
-        }
-        int rem=q.remove();
-        
-        return rem;
-        
+        return q.remove();
     }
     
     public int top() {
-        int n=q.size();
-        for(int i=0;i<n-1;i++){
-            q.add(q.remove());
-        }
-        int rem=q.remove();
-        q.add(rem);
-        return rem;
+
+        return q.peek();
+        
         
        
         
