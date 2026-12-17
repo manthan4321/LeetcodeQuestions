@@ -10,27 +10,24 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        if(head==null || head.next==null) return head;
+        if(head==null) return null;
+        LinkedHashMap<Integer,Integer>map=new LinkedHashMap<>();
         ListNode dummy=new ListNode(-1);
         ListNode t=dummy;
-        ListNode i=head;
-        while(i!=null){
-            if(i.next==null || i.val!=i.next.val){
-        t.next=i;
-        t=i;
-        i=i.next;
-       }
-       else{
-        ListNode j=i.next;
-        while(j!=null && j.val==i.val){
-            j=j.next;
+        ListNode temp=head;
+        while(temp!=null){
+            map.put(temp.val,map.getOrDefault(temp.val,0)+1);
+            temp=temp.next;
         }
-        i=j;
-       }
-       
+
+        for(int ele:map.keySet()){
+            if(map.get(ele)==1){
+                ListNode nn=new ListNode(ele);
+                t.next=nn;
+                t=nn;
+            }
         }
-        t.next=i;
-       return dummy.next;
+        return dummy.next;
         
     }
 }
