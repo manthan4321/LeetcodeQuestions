@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0560-subarray-sum-equals-k](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0560-subarray-sum-equals-k) |
+| [0605-can-place-flowers](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0645-set-mismatch) |
 | [0682-baseball-game](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0682-baseball-game) |
 | [0704-binary-search](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0704-binary-search) |
@@ -651,6 +652,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0011-container-with-most-water) |
+| [0605-can-place-flowers](https://github.com/manthan4321/LeetcodeQuestions/tree/master/0605-can-place-flowers) |
 ## Range Minimum/Maximum Query
 |  |
 | ------- |
